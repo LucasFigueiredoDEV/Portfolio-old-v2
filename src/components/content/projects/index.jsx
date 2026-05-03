@@ -14,6 +14,12 @@ function Projects({ lang }) {
       demo: "https://lulucasdev.com/",
     },
     {
+      title: "Finance API",
+      description: "API for financial management.",
+      tech: ["Laravel", "PHP", "MySQL", "Sanctum", "PHPUnit"],
+      github: "https://github.com/LucasFigueiredoDEV/finance-api",
+    },
+    {
       title: "HCP Management Selection Process",
       description: "Website where all selection processes for HCP units are carried out.",
       tech: ["Laravel", "PHP", "MySQL", "Bootstrap"],
@@ -47,6 +53,12 @@ function Projects({ lang }) {
       tech: ["React", "JavaScript", "Bootstrap"],
       github: "https://github.com/LucasFigueiredoDEV/Portfolio",
       demo: "https://lulucasdev.com/",
+    },
+    {
+      title: "API Financeira",
+      description: "API para gestão financeira.",
+      tech: ["Laravel", "PHP", "MySQL", "Sanctum", "PHPUnit"],
+      github: "https://github.com/LucasFigueiredoDEV/finance-api",
     },
     {
       title: "Processo Seletivo HCP Gestão",
@@ -135,6 +147,8 @@ function Projects({ lang }) {
                       </a>
                     )}
 
+                    
+                    {project.demo && (
                     <a
                       href={project.demo}
                       className="btn btn-dark w-50"
@@ -143,6 +157,7 @@ function Projects({ lang }) {
                     >
                       <i className="bi bi-box-arrow-up-right" id="iconDemoProjects"></i> {t.demo}
                     </a>
+                    )}
                   </div>
                 </div>
               </div>
