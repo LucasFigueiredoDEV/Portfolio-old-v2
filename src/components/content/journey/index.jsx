@@ -13,28 +13,52 @@ function Journey({ lang }) {
       title: "Senior Development Analyst",
       date: "October 2026 / Present",
       company: "Hospital de Câncer de Pernambuco - HCP",
-      description: "I develop, modernize, and maintain software at the Hospital de Câncer de Pernambuco, including the Invoice and Quality portals. I define software architecture and coding standards, document systems, review code, and mentor a junior developer. I work with business teams to refine requirements and organize development using agile methods. I also build custom GLPI plugins, address security vulnerabilities, monitor test coverage, and automate testing and deployment through CI/CD pipelines. I manage application servers and work to reduce technical debt and improve reliability."
+      description: "I lead the development, modernization, and maintenance of the Hospital de Câncer de Pernambuco's institutional systems, connecting technical decisions with the needs of the hospital's teams.",
+      highlights: [
+        { title: "Systems and architecture", detail: "Modernize the Invoice and Quality portals, develop custom GLPI plugins, and define development standards and technical documentation." },
+        { title: "Quality and security", detail: "Introduce automated tests and code coverage metrics, review code, and identify and fix security vulnerabilities." },
+        { title: "Delivery and infrastructure", detail: "Automate tests and deployments with CI/CD, manage application servers, and improve system reliability while reducing technical debt." },
+        { title: "Collaboration and leadership", detail: "Refine requirements with stakeholders, organize work using agile methods, and mentor a junior developer." }
+      ]
     },
     {
       id: 1,
-      title: "Junior Developer",
-      date: "September 2025",
+      title: "Full Stack Developer",
+      date: "September 2025 / September 2026",
       company: "VerdanaTech",
-      description: "I worked as a Full Stack Developer, with experience in building web, mobile, and desktop applications, delivering end-to-end solutions with a strong focus on performance, scalability, and user experience. On the back-end, I used PHP and Laravel to develop robust, secure, and well-structured APIs. On the front-end, I worked with JavaScript and Bootstrap to create modern, responsive interfaces aligned with best usability practices. I also developed mobile applications using Ionic and desktop solutions with Electron, expanding product reach and ensuring consistency across multiple platforms. I have experience creating plugins, pages, and services, actively participating in the entire development lifecycle from requirements definition to final delivery always aiming to generate real business value and optimize processes. I am results-oriented, with a strong focus on clean code, best practices, and continuous improvement, contributing to the development of efficient and scalable systems."
+      description: "I built and maintained web, mobile, and desktop applications, delivering solutions from requirements through deployment with a focus on performance, scalability, and user experience.",
+      highlights: [
+        { title: "Back end", detail: "Developed and maintained systems and REST APIs with PHP and Laravel, focusing on security, scalability, and code structure." },
+        { title: "Front end", detail: "Built responsive interfaces with JavaScript and Bootstrap, following UI and UX practices." },
+        { title: "Cross-platform solutions", detail: "Developed mobile applications with Ionic and desktop applications with Electron, as well as plugins, pages, and services tailored to business requirements." },
+        { title: "Delivery and improvement", detail: "Participated in the full development cycle, wrote maintainable code, and improved system performance and processes to support business needs." }
+      ]
     },
     {
       id: 2,
       title: "Junior Development Analyst",
       date: "February 2025 / September 2025",
       company: "HCP Gestão",
-      description: "Full Stack Developer responsible for the end-to-end development and maintenance of web applications, working across both back-end and front-end layers. I developed user interfaces and implemented all application functionalities, ensuring complete system delivery. On the back end, I worked with PHP and Python using the Laravel framework to build robust APIs and systems, while on the front end I used JavaScript and Bootstrap to create intuitive and responsive interfaces. I also handled SQL-based database modeling, optimization, and management. A major professional challenge was independently designing and developing a complete training and course platform, which significantly enhanced my technical skills, problem-solving abilities, and understanding of full-cycle software development."
+      description: "I developed and maintained complete web applications across the back end and front end, from planning through production, with a focus on reliable delivery and business needs.",
+      highlights: [
+        { title: "Back end and APIs", detail: "Built and maintained scalable services and APIs using PHP, Python, and Laravel." },
+        { title: "Front end and data", detail: "Created responsive interfaces with JavaScript and Bootstrap, and modeled, optimized, and managed SQL databases." },
+        { title: "Training platform", detail: "Planned, developed, and deployed a complete training and course platform, from initial concept to production." },
+        { title: "Development cycle", detail: "Worked across the full software lifecycle, strengthening my problem-solving and system architecture skills while delivering maintainable solutions." }
+      ]
     },
     {
       id: 3,
-      title: "Development Trainee",
+      title: "Software Development Intern",
       date: "January 2024 / January 2025",
       company: "HCP Gestão",
-      description: "Started my professional journey as a Trainee developer in HCP Gestão, learning and growing in a collaborative environment."
+      description: "As a software development intern at HCP Gestão, I contributed to web applications and gained hands-on experience across front-end, back-end, and database work.",
+      highlights: [
+        { title: "Back end", detail: "Developed and maintained application features with PHP and Laravel." },
+        { title: "Front end", detail: "Built interactive, responsive interfaces with JavaScript and Bootstrap." },
+        { title: "Databases", detail: "Used MySQL to model data, optimize queries, and manage information." },
+        { title: "Teamwork and learning", detail: "Collaborated with the development team on scalable solutions and learned about real development workflows and agile practices." }
+      ]
     }
   ];
 
@@ -45,28 +69,52 @@ function Journey({ lang }) {
       title: "Analista de Desenvolvimento Sênior",
       date: "Outubro 2026 / Atual",
       company: "Hospital de Câncer de Pernambuco - HCP",
-      description: "Desenvolvo, modernizo e mantenho sistemas do Hospital de Câncer de Pernambuco, incluindo o Portal de Notas Fiscais e o Portal da Qualidade. Defino padrões de arquitetura e desenvolvimento, documento sistemas, reviso código e oriento um desenvolvedor júnior. Trabalho com as áreas de negócio para refinar requisitos e organizo as demandas da equipe com metodologias ágeis. Também desenvolvo plugins personalizados para o GLPI, corrijo vulnerabilidades de segurança, acompanho a cobertura de testes e automatizo testes e entregas com CI/CD. Administro servidores de aplicações e trabalho para reduzir a dívida técnica e melhorar a estabilidade dos sistemas."
+      description: "Lidero o desenvolvimento, a modernização e a sustentação de sistemas institucionais do Hospital de Câncer de Pernambuco, alinhando as decisões técnicas às necessidades das equipes do hospital.",
+      highlights: [
+        { title: "Sistemas e arquitetura", detail: "Modernizo o Portal de Notas Fiscais e o Portal da Qualidade, desenvolvo plugins para o GLPI e defino padrões de desenvolvimento e documentação técnica." },
+        { title: "Qualidade e segurança", detail: "Implanto testes automatizados e métricas de cobertura, reviso código e identifico e corrijo vulnerabilidades de segurança." },
+        { title: "Entregas e infraestrutura", detail: "Automatizo testes e entregas com CI/CD, administro servidores de aplicações e trabalho na estabilidade dos sistemas e na redução da dívida técnica." },
+        { title: "Colaboração e liderança", detail: "Refino requisitos com as áreas de negócio, organizo demandas com metodologias ágeis e acompanho o desenvolvimento de um profissional júnior." }
+      ]
     },
     {
       id: 1,
-      title: "Desenvolvedor Júnior",
-      date: "Setembro 2025",
+      title: "Desenvolvedor Full Stack",
+      date: "Setembro 2025 / Setembro 2026",
       company: "VerdanaTech",
-      description: "Atuei como Desenvolvedor Full Stack, com experiência no desenvolvimento de aplicações web, mobile e desktop, entregando soluções completas com foco em performance, escalabilidade e experiência do usuário. No back-end, utilizei PHP e Laravel para construção de APIs robustas, seguras e bem estruturadas. No front-end, trabalhei com JavaScript e Bootstrap, desenvolvendo interfaces modernas, responsivas e alinhadas às melhores práticas de usabilidade. Também desenvolvi aplicações mobile com Ionic e soluções desktop com Electron, ampliando a abrangência dos produtos e garantindo consistência entre diferentes plataformas. Tenho experiência na criação de plugins, páginas e serviços, participando de todo o ciclo de desenvolvimento desde a definição de requisitos até a entrega final sempre buscando gerar valor real para o negócio e otimizar processos. Sou orientado a resultados, com foco em código limpo, boas práticas e melhoria contínua, contribuindo para a construção de sistemas eficientes e escaláveis."
+      description: "Desenvolvi e mantive aplicações web, mobile e desktop, participando da entrega de soluções desde o levantamento de requisitos até a implantação, com foco em desempenho, escalabilidade e experiência do usuário.",
+      highlights: [
+        { title: "Back-end", detail: "Desenvolvi e mantive sistemas e APIs RESTful com PHP e Laravel, com atenção à segurança, escalabilidade e estrutura do código." },
+        { title: "Front-end", detail: "Construí interfaces responsivas com JavaScript e Bootstrap, seguindo boas práticas de UI e UX." },
+        { title: "Soluções multiplataforma", detail: "Desenvolvi aplicações mobile com Ionic e desktop com Electron, além de plugins, páginas e serviços alinhados aos requisitos do negócio." },
+        { title: "Entregas e melhoria contínua", detail: "Participei de todo o ciclo de desenvolvimento, escrevi código de fácil manutenção e trabalhei na melhoria do desempenho dos sistemas e dos processos." }
+      ]
     },
     {
       id: 2,
       title: "Analista de Desenvolvimento Júnior",
       date: "Fevereiro 2025 / Setembro 2025",
       company: "HCP Gestão",
-      description: "Desenvolvedor Full Stack responsável pelo desenvolvimento e manutenção de aplicações web, atuando tanto no back-end quanto no front-end. Desenvolvi interfaces de usuário e implementei todas as funcionalidades das aplicações, garantindo a entrega completa do sistema. No back-end, trabalhei com PHP e Python usando o framework Laravel para construir APIs robustas e sistemas, enquanto no front-end usei JavaScript e Bootstrap para criar interfaces intuitivas e responsivas. Também realizei modelagem, otimização e gerenciamento de banco de dados SQL. Um grande desafio profissional foi projetar e desenvolver de forma independente uma plataforma completa de treinamento e cursos, o que melhorou significativamente minhas habilidades técnicas, capacidade de resolução de problemas e compreensão do desenvolvimento de software de ciclo completo."
+      description: "Desenvolvi e mantive aplicações web completas, atuando no back-end e no front-end desde o planejamento até a produção, com foco em entregas confiáveis e nas necessidades do negócio.",
+      highlights: [
+        { title: "Back-end e APIs", detail: "Desenvolvi e mantive serviços e APIs escaláveis com PHP, Python e Laravel." },
+        { title: "Front-end e dados", detail: "Criei interfaces responsivas com JavaScript e Bootstrap e modelei, otimizei e gerenciei bancos de dados SQL." },
+        { title: "Plataforma de treinamentos", detail: "Planejei, desenvolvi e implantei uma plataforma completa de treinamentos e cursos, da concepção à disponibilização em produção." },
+        { title: "Ciclo de desenvolvimento", detail: "Atuei em todas as etapas do desenvolvimento de software, aprimorando minhas habilidades de resolução de problemas e arquitetura de sistemas e entregando soluções de fácil manutenção." }
+      ]
     },
     {
       id: 3,
-      title: "Estagiário de Desenvolvimento",
+      title: "Estagiário de Desenvolvimento de Software",
       date: "Janeiro 2024 / Janeiro 2025",
       company: "HCP Gestão",
-      description: "Comecei minha jornada profissional como estagiário na HCP Gestão, aprendendo e crescendo em um ambiente colaborativo."
+      description: "Como estagiário de desenvolvimento na HCP Gestão, contribuí para aplicações web e adquiri experiência prática em front-end, back-end e bancos de dados.",
+      highlights: [
+        { title: "Back-end", detail: "Desenvolvi e mantive funcionalidades com PHP e Laravel." },
+        { title: "Front-end", detail: "Construí interfaces interativas e responsivas com JavaScript e Bootstrap." },
+        { title: "Banco de dados", detail: "Utilizei MySQL na modelagem de dados, otimização de consultas e gerenciamento de informações." },
+        { title: "Trabalho em equipe e aprendizado", detail: "Colaborei com a equipe na entrega de soluções escaláveis e conheci fluxos reais de desenvolvimento e práticas ágeis." }
+      ]
     }
   ];
 
@@ -117,6 +165,16 @@ function Journey({ lang }) {
                 </h4>
                 <h6>{t.company}: {item.company}</h6>
                 <p>{item.description}</p>
+                {item.highlights && (
+                  <ul className="journey-highlights">
+                    {item.highlights.map(highlight => (
+                      <li key={highlight.title}>
+                        <strong>{highlight.title}</strong>
+                        <span>{highlight.detail}</span>
+                      </li>
+                    ))}
+                  </ul>
+                )}
               </div>
             ))}
           </div>
