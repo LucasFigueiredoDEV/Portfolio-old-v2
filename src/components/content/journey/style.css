@@ -135,6 +135,32 @@
     box-shadow: 0 0 0 4px var(--journey-bullet-shadow);
 }
 
+.journey-highlights {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 0;
+    display: grid;
+    gap: 14px;
+}
+
+.journey-highlights li {
+    padding-left: 14px;
+    border-left: 2px solid var(--journey-border);
+}
+
+.journey-highlights strong,
+.journey-highlights span {
+    display: block;
+}
+
+.journey-highlights strong {
+    margin-bottom: 3px;
+}
+
+.journey-highlights span {
+    line-height: 1.5;
+}
+
 .load-more-btn {
     margin-top: 20px;
     padding: 8px 25px;
