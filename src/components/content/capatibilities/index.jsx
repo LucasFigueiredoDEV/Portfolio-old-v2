@@ -3,7 +3,7 @@ import "./style.css";
 
 
 const skills = [
-  "PHP", "Laravel", "Node.js",
+  "PHP", "Python", "Laravel", "Node.js",
   "JavaScript", "React", "Vue", "HTML5", "CSS3",
   "MySQL",
   "Git", "Bootstrap"
