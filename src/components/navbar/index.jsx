@@ -25,27 +25,45 @@ function Navbar({ darkMode, handleChangeTheme, defaultLang, handleChangeLang }) 
   const [activeLink, setActiveLink] = useState("about");
 
   useEffect(() => {
-    const sections = document.querySelectorAll("section[id]");
+    const sections = Array.from(document.querySelectorAll("main section[id]"));
     if (sections.length === 0) return;
 
-    const observerOptions = {
-      root: null,
-      rootMargin: "-80px 0px -0px 0px",
-      threshold: 0.3,
+    const navbar = document.querySelector(".navbar-container");
+    let animationFrame;
+
+    const updateActiveLink = () => {
+      const activationLine = (navbar?.getBoundingClientRect().bottom ?? 0) + 16;
+      const atPageEnd = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+      let currentSection = sections[0].id;
+
+      if (atPageEnd) {
+        currentSection = sections[sections.length - 1].id;
+      } else {
+        for (const section of sections) {
+          if (section.getBoundingClientRect().top <= activationLine) {
+            currentSection = section.id;
+          } else {
+            break;
+          }
+        }
+      }
+
+      setActiveLink(currentSection);
     };
 
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          setActiveLink(entry.target.id);
-        }
-      });
-    }, observerOptions);
+    const scheduleUpdate = () => {
+      cancelAnimationFrame(animationFrame);
+      animationFrame = requestAnimationFrame(updateActiveLink);
+    };
 
-    sections.forEach((section) => observer.observe(section));
+    updateActiveLink();
+    window.addEventListener("scroll", scheduleUpdate, { passive: true });
+    window.addEventListener("resize", scheduleUpdate);
 
     return () => {
-      sections.forEach((section) => observer.unobserve(section));
+      window.removeEventListener("scroll", scheduleUpdate);
+      window.removeEventListener("resize", scheduleUpdate);
+      cancelAnimationFrame(animationFrame);
     };
   }, []);
 
