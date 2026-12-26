@@ -59,9 +59,16 @@
 .about-buttons {
   margin-top: 25px;
   display: flex;
+  flex-wrap: wrap;
   gap: 10px;
 }
 
 .about-buttons .btn {
   border-radius: 8px;
+}
+
+.about-resume-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
 }
