@@ -10,7 +10,9 @@ function Aboutme({ lang }) {
       text1: "I'm Lucas, a developer with experience in PHP and Laravel, focused on building robust APIs and well-structured systems. I enjoy solving complex problems and turning ideas into efficient solutions.",
       text2: "Currently, I'm deepening my knowledge in architecture, best practices, and integrations, always seeking to evolve as a developer.",
       btnProjects: "View projects",
-      btnContact: "Contact"
+      btnContact: "Contact",
+      btnResume: "View resume (PDF)",
+      resumePath: "/files/CV - Lucas Figueiredo.pdf"
     },
     pt: {
       tag: "Sobre mim",
@@ -18,7 +20,9 @@ function Aboutme({ lang }) {
       text1: "Sou o Lucas, desenvolvedor com experiência em PHP e Laravel, focado na construção de APIs robustas e sistemas bem estruturados. Gosto de resolver problemas complexos e transformar ideias em soluções eficientes.",
       text2: "Atualmente venho aprofundando meus conhecimentos em arquitetura, boas práticas e integrações, sempre buscando evoluir como dev.",
       btnProjects: "Ver projetos",
-      btnContact: "Contato"
+      btnContact: "Contato",
+      btnResume: "Ver currículo (PDF)",
+      resumePath: "/files/Curriculo - Lucas Figueiredo.pdf"
     }
   };
 
@@ -56,6 +60,9 @@ function Aboutme({ lang }) {
               </a>
               <a href="#contact" className="btn btn-outline-light">
                 {t.btnContact}
+              </a>
+              <a href={t.resumePath} className="btn btn-success about-resume-btn" target="_blank" rel="noopener noreferrer">
+                <i className="bi bi-file-earmark-pdf" aria-hidden="true"></i> {t.btnResume}
               </a>
             </div>
           </div>
