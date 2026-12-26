@@ -174,8 +174,11 @@ body.light-theme .btn-outline-light:hover {
 
 
 html {
-    scroll-margin-top: 80px;
     scroll-behavior: smooth;
+}
+
+main section[id] {
+    scroll-margin-top: 80px;
 }
 
 .app-layout {
