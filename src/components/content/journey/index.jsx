@@ -8,12 +8,19 @@ function Journey({ lang }) {
 
   const journeyDataEn = [
     {
-      id: 1,
+      id: 4,
       actual: true,
+      title: "Senior Development Analyst",
+      date: "October 2026 / Present",
+      company: "Hospital de Câncer de Pernambuco - HCP",
+      description: "I develop, modernize, and maintain software at the Hospital de Câncer de Pernambuco, including the Invoice and Quality portals. I define software architecture and coding standards, document systems, review code, and mentor a junior developer. I work with business teams to refine requirements and organize development using agile methods. I also build custom GLPI plugins, address security vulnerabilities, monitor test coverage, and automate testing and deployment through CI/CD pipelines. I manage application servers and work to reduce technical debt and improve reliability."
+    },
+    {
+      id: 1,
       title: "Junior Developer",
       date: "September 2025",
       company: "VerdanaTech",
-      description: "I work as a Full Stack Developer, with experience in building web, mobile, and desktop applications, delivering end-to-end solutions with a strong focus on performance, scalability, and user experience. On the back-end, I use PHP and Laravel to develop robust, secure, and well-structured APIs. On the front-end, I work with JavaScript and Bootstrap to create modern, responsive interfaces aligned with best usability practices. I also develop mobile applications using Ionic and desktop solutions with Electron, expanding product reach and ensuring consistency across multiple platforms. I have experience creating plugins, pages, and services, actively participating in the entire development lifecycle from requirements definition to final delivery always aiming to generate real business value and optimize processes. I am results-oriented, with a strong focus on clean code, best practices, and continuous improvement, contributing to the development of efficient and scalable systems."
+      description: "I worked as a Full Stack Developer, with experience in building web, mobile, and desktop applications, delivering end-to-end solutions with a strong focus on performance, scalability, and user experience. On the back-end, I used PHP and Laravel to develop robust, secure, and well-structured APIs. On the front-end, I worked with JavaScript and Bootstrap to create modern, responsive interfaces aligned with best usability practices. I also developed mobile applications using Ionic and desktop solutions with Electron, expanding product reach and ensuring consistency across multiple platforms. I have experience creating plugins, pages, and services, actively participating in the entire development lifecycle from requirements definition to final delivery always aiming to generate real business value and optimize processes. I am results-oriented, with a strong focus on clean code, best practices, and continuous improvement, contributing to the development of efficient and scalable systems."
     },
     {
       id: 2,
@@ -33,12 +40,19 @@ function Journey({ lang }) {
 
   const journeyDataPt = [
     {
-      id: 1,
+      id: 4,
       actual: true,
+      title: "Analista de Desenvolvimento Sênior",
+      date: "Outubro 2026 / Atual",
+      company: "Hospital de Câncer de Pernambuco - HCP",
+      description: "Desenvolvo, modernizo e mantenho sistemas do Hospital de Câncer de Pernambuco, incluindo o Portal de Notas Fiscais e o Portal da Qualidade. Defino padrões de arquitetura e desenvolvimento, documento sistemas, reviso código e oriento um desenvolvedor júnior. Trabalho com as áreas de negócio para refinar requisitos e organizo as demandas da equipe com metodologias ágeis. Também desenvolvo plugins personalizados para o GLPI, corrijo vulnerabilidades de segurança, acompanho a cobertura de testes e automatizo testes e entregas com CI/CD. Administro servidores de aplicações e trabalho para reduzir a dívida técnica e melhorar a estabilidade dos sistemas."
+    },
+    {
+      id: 1,
       title: "Desenvolvedor Júnior",
       date: "Setembro 2025",
       company: "VerdanaTech",
-      description: "Atuo como Desenvolvedor Full Stack, com experiência no desenvolvimento de aplicações web, mobile e desktop, entregando soluções completas com foco em performance, escalabilidade e experiência do usuário. No back-end, utilizo PHP e Laravel para construção de APIs robustas, seguras e bem estruturadas. No front-end, trabalho com JavaScript e Bootstrap, desenvolvendo interfaces modernas, responsivas e alinhadas às melhores práticas de usabilidade. Também desenvolvo aplicações mobile com Ionic e soluções desktop com Electron, ampliando a abrangência dos produtos e garantindo consistência entre diferentes plataformas. Tenho experiência na criação de plugins, páginas e serviços, participando de todo o ciclo de desenvolvimento desde a definição de requisitos até a entrega final sempre buscando gerar valor real para o negócio e otimizar processos. Sou orientado a resultados, com foco em código limpo, boas práticas e melhoria contínua, contribuindo para a construção de sistemas eficientes e escaláveis."
+      description: "Atuei como Desenvolvedor Full Stack, com experiência no desenvolvimento de aplicações web, mobile e desktop, entregando soluções completas com foco em performance, escalabilidade e experiência do usuário. No back-end, utilizei PHP e Laravel para construção de APIs robustas, seguras e bem estruturadas. No front-end, trabalhei com JavaScript e Bootstrap, desenvolvendo interfaces modernas, responsivas e alinhadas às melhores práticas de usabilidade. Também desenvolvi aplicações mobile com Ionic e soluções desktop com Electron, ampliando a abrangência dos produtos e garantindo consistência entre diferentes plataformas. Tenho experiência na criação de plugins, páginas e serviços, participando de todo o ciclo de desenvolvimento desde a definição de requisitos até a entrega final sempre buscando gerar valor real para o negócio e otimizar processos. Sou orientado a resultados, com foco em código limpo, boas práticas e melhoria contínua, contribuindo para a construção de sistemas eficientes e escaláveis."
     },
     {
       id: 2,
